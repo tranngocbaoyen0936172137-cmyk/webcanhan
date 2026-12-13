@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f7ff;
+    color: #34445c;
+    line-height: 1.7;
+}
+
+header {
+    background: #b9dcf5;
+    padding: 18px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #315c80;
+}
+
+nav a {
+    text-decoration: none;
+    color: #315c80;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(135deg, #c9e7fa, #eaf5ff);
+}
+
+.avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 32px;
+    color: #315c80;
+}
+
+.hero p {
+    margin: 12px 0;
+}
+
+.btn {
+    display: inline-block;
+    background: #619dca;
+    color: white;
+    padding: 10px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+section {
+    padding: 45px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: #477da8;
+    margin-bottom: 25px;
+    font-size: 27px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #b7cddd55;
+    margin: 12px auto;
+    max-width: 700px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.cards .card {
+    width: 100%;
+    margin: 0;
+}
+
+.card h3 {
+    color: #477da8;
+    margin-bottom: 10px;
+}
+
+footer {
+    background: #b9dcf5;
+    text-align: center;
+    padding: 22px;
+    color: #315c80;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0 6px;
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">MY WEBSITE ♡</div>
+    <nav>
+        <a href="#home">Trang chủ</a>
+        <a href="#about">Giới thiệu</a>
+        <a href="#hobby">Sở thích</a>
+        <a href="#contact">Liên hệ</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <img class="avatar"
+src="images/avatar.jpg"
+alt="Ảnh đại diện">
+
+    <h1>Xin chào! Mình là [Bảo Yến] 👋</h1>
+    <p>Chào mừng bạn đến với website cá nhân của mình!</p>
+    <a href="#about" class="btn">Khám phá thêm</a>
+</div>
+
+<section id="about">
+    <h2>🌷 Giới thiệu bản thân</h2>
+    <div class="card">
+        <p><b>Họ và tên:</b> Bảo Yến</p>
+        <p><b>Lớp:</b> 12/1</p>
+        <p><b>Trường:</b> THPT Nguyễn Thái Bình</p>
+        <p><b>Quê quán:</b> Thăng An</p>
+        <p>Mình là một người dễ thương, hòa đồng và luôn muốn khám phá những điều mới.</p>
+    </div>
+</section>
+
+<section id="hobby">
+    <h2>💗 Sở thích của mình</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>🎵 Âm nhạc</h3>
+            <p>Mình thích nghe nhạc mỗi khi rảnh rỗi.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎮 Giải trí</h3>
+            <p>Mình thích chơi game và xem phim.</p>
+        </div>
+
+        <div class="card">
+            <h3>📚 Học tập</h3>
+            <p>Mình thích học hỏi và khám phá kiến thức mới.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌍 Du lịch</h3>
+            <p>Mình thích khám phá những vùng đất mới.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>⭐ Ước mơ tương lai</h2>
+    <div class="card">
+        <p>
+            Mình luôn cố gắng học tập và hoàn thiện bản thân
+            mỗi ngày để thực hiện được những ước mơ của mình.
+        </p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>📩 Liên hệ với mình</h2>
+    <div class="card">
+        <p>Facebook: https://www.facebook.com/share/1CDWHtkE8h/?mibextid=wwXIfr</p>
+       
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 My Personal Website ♡</p>
+    <p>Made with love by Bảo Yến </p>
+</footer>
+
+</body>
+</html>
